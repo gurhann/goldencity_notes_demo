@@ -11,10 +11,11 @@ services:
       dockerfile: Dockerfile.dev
     environment:
       HOST: 0.0.0.0
+      PORT: "3001"
       CHOKIDAR_USEPOLLING: "true"
       REACT_APP_NOTES_API_URL: http://localhost:8080
     ports:
-      - "3000:3000"
+      - "3001:3001"
     depends_on:
       - notes-api
 
